@@ -1,0 +1,9 @@
+[2026-04-06 13:58:51,565] 17 root - INFO - data loading started...
+[2026-04-06 13:58:51,569] 86 llama_index.core.readers.file.base - WARNING - `llama-index-readers-file` package not found, some file readers will not be available if not provided by the `file_extractor` parameter.
+[2026-04-06 13:58:51,572] 20 root - INFO - data loading completed...
+[2026-04-06 13:58:51,947] 86 root - INFO - Initializing Gemini embedding model
+[2026-04-06 13:58:53,870] 98 root - INFO - Creating VectorStoreIndex
+[2026-04-06 13:58:55,640] 1025 httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-embedding-001:batchEmbedContents "HTTP/1.1 200 OK"
+[2026-04-06 13:58:55,806] 102 root - INFO - Persisting index
+[2026-04-06 13:58:55,933] 106 root - INFO - Creating query engine
+[2026-04-06 13:58:56,420] 1025 httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-embedding-001:batchEmbedContents "HTTP/1.1 200 OK"
